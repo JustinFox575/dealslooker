@@ -17,7 +17,11 @@
   "vars": {
     "AUTH_ADAPTER": "memory"
   },
-
+  "routes": [
+    { "pattern": "dealslooker.com", "custom_domain": true },
+    { "pattern": "www.dealslooker.com", "custom_domain": true }
+  ],
+  "workers_dev": true,
   "observability": {
     "enabled": true
   }
